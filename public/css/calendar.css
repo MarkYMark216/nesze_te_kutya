@@ -1,0 +1,75 @@
+  .calendar {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+
+  .calendar th {
+    background-color: #f3f3f3;
+    color: #333;
+    padding: 10px;
+    border: 1px solid #ccc;
+    text-align: center;
+  }
+
+  .calendar td {
+    height: 80px;
+    border: 1px solid #ddd;
+    vertical-align: top;
+    padding: 5px;
+    background-color: #fff;
+    transition: background-color 0.3s ease;
+  }
+
+  /* Hónapváltó navigáció stílusa */
+.month-navigation {
+    position: relative; /* biztosítja, hogy a z-index működjön */
+    z-index: 1000;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.month-navigation a {
+    text-decoration: none;
+    padding: 5px 12px;
+    background-color: #0078d7;
+    color: #fff;
+    border-radius: 5px;
+    margin: 0 5px;
+    display: inline-block;
+}
+
+.month-navigation a:hover {
+    background-color: #005ea0;
+    cursor: pointer;
+}
+
+  .calendar td:hover {
+    background-color: #e6f7ff !important;
+    cursor: pointer;
+  }
+
+  .calendar td.today {
+    background-color: #cce5ff;
+    border: 2px solid #0078d7;
+  }
+
+  .calendar td.event {
+    background-color: #d4edda;
+    border-left: 4px solid #28a745;
+  }
+  .calendar-day.today {
+    background-color: #dfffe0; /* halvány zöld */
+    border: 2px solid #28a745; /* opcionális keret */
+    font-weight: bold;
+  }
+
+  .cbx-yellow {
+    background-color: #FFF7CC !important; /* világos sárga */
+    color: #212529; /* jól olvasható szöveg */
+  }
+
+  .cbx-green {
+    background-color: #E9F7EF !important; /* világos zöld */
+    color: #212529;
+  }
